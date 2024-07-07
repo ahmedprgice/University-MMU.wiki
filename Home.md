@@ -1,2 +1,2 @@
 Welcome to the University-MMU wiki!
-![image](https://github.com/ahmedprgice/University-MMU/assets/156314858/a69be50d-c073-4f14-b2ff-ed3b9abf7949)
+![image](https://github.com/ahmedprgice/University-MMU/assets/156314858/b695b40d-b84c-46b1-85ed-7c23d8508157)
